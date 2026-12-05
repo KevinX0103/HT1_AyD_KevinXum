@@ -1,7 +1,7 @@
 {
   "name": "ht1-ayd1-api",
-  "version": "1.0.0",
-  "description": "API REST que muestra mi nombre y mi canción favorita",
+  "version": "1.0.1",
+  "description": "API REST que muestra mi nombre y mi álbum favorito",
   "main": "index.js",
   "scripts": {
     "start": "node index.js"
