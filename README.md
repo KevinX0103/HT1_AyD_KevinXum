@@ -1,0 +1,12 @@
+# Hoja de Trabajo 1 - AYD1
+
+API REST con Node.js + Express versionada con GitFlow, Conventional Commits y tags.
+
+## Ejecutar
+
+```bash
+npm install
+npm start
+```
+
+Abrir http://localhost:3000/api/info
