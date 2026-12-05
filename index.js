@@ -10,8 +10,8 @@ app.get('/', (req, res) => {
 app.get('/api/info', (req, res) => {
   res.json({
     nombre: 'Kevin',
-    cancionFavorita: 'Unforgettable - French Montana ft. Swae Lee',
-    version: '1.0.0'
+    albumFavorito: 'Jungle Rules - French Montana',
+    version: '1.0.1'
   });
 });
 
