@@ -10,3 +10,7 @@ npm start
 ```
 
 Abrir http://localhost:3000/api/info
+
+## Versiones
+
+- **v1.0.0**: muestra nombre y canción favorita.
